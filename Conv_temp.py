@@ -1,0 +1,25 @@
+#Sistema de Conversão de Temperatura
+
+# Onde o Usuario vai Inseri a Temperatura para Corverter
+Cel = float (input("Temperatura em Celsius: "))
+Fah = float (input("Temperatura em Farenheit: "))
+Kel = float (input("Temperatura em Kelvin: "))
+
+#Calculo para Converter (°C para K) e (°C para °F)
+Conv = (Cel + 273.15),((Cel * 1.8) + 32)
+print("==================================================================================================================")
+print("O Valor de Celsius para kelvin e:","(", Conv[0], "K",")", "O valor de Celsius para Fahenheit e: ", "(",Conv[1], "°F",")")
+print("==================================================================================================================")
+print("")
+#Calculo para Converte (K para °C) e (K para °F)
+Conv2 = (Kel - 273.15),((Kel - 273.15) * 1.8 + 32)
+print("==================================================================================================================")
+print("O Valor de Kelvin para Celsius e: ","(", Conv2[0],"°C",")", "O valor de Kelvin Para Farenheit e: ", "(",Conv2[1], "°F",")")
+print("==================================================================================================================")
+print("")
+#Calculo para Converter (°F para °C) e (°F para K) 
+Conv3 = ((Fah - 32) / 1.8),(((Fah - 32) / 1.8) + 273.15)
+print("==================================================================================================================")
+print("O Valor de Farenheit para Celsius e: ","(", Conv3[0], "°C",")", "O valor de Farenheit para Kelvin e: ","(", Conv3[1],"K",")")
+print("==================================================================================================================")
+print("")
